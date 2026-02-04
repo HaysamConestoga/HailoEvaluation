@@ -1,0 +1,18 @@
+# Core AI model
+ultralytics>=8.0.0
+
+# Video processing
+opencv-python>=4.8.0
+
+# System monitoring
+psutil>=5.9.0
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Plotting
+matplotlib>=3.7.0
+
+# Optional (safe to keep)
+python-dateutil
